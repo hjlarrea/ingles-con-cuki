@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es-AR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Inglés con Cuki</title><meta name="description" content="Practicá las preguntas orales de Trinity GESE Grade 2 con Cuki."><link rel="stylesheet" href="style.css"><script src="audio/clips.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<main>
+  <header><strong>Inglés con Cuki</strong><details id="options"><summary>Opciones</summary>
+    <div class="options-panel">
+      <label for="questionPicker">Elegir pregunta</label><select id="questionPicker"></select>
+      <button class="secondary" id="speed" aria-pressed="false">Audio a velocidad normal</button>
+      <button class="secondary" id="openStudio">Configurar audios</button>
+    </div>
+  </details></header>
+  <section class="hero"><div class="hero-copy"><h1>¡Hola, <em>Valentino!</em></h1><p>¿Practicamos inglés juntos?</p></div><div class="hero-art"><span class="orbit"></span><span class="spark a">✦</span><span class="spark b">✧</span><img src="cuki.png" alt="Cuki sonríe con los brazos abiertos"></div></section>
+  <div class="progress-wrap"><div><strong>Tu progreso</strong><span id="progressCount"></span></div><progress id="progress" max="15" value="0" aria-label="Preguntas practicadas"></progress></div>
+  <div class="exercise-heading"><h2 id="topic"></h2><span id="count"></span></div>
+  <section class="exercise" aria-labelledby="topic">
+    <div class="line-meta"><span class="eyebrow"><b aria-hidden="true">“</b> PREGUNTA DE CUKI</span><div id="variants" class="variants"></div></div>
+    <div class="phrase" id="question" lang="en-GB"></div>
+    <button id="questionPlay" class="secondary play" hidden>▶ &nbsp; Escuchar pregunta</button>
+    <p class="audio-note" id="audioNote" role="status"></p>
+    <div class="answer-card"><p>¡Tu turno! Respondé en voz alta.</p>
+    <button id="reveal" class="primary" aria-controls="answerPanel" aria-expanded="false">Ver ejemplo</button>
+    <div id="answerPanel" hidden><div class="variants" id="answerVariants"></div><div class="answer phrase" id="answer" lang="en-GB"></div><button id="answerPlay" class="secondary play">▶ &nbsp; Escuchar respuesta</button></div></div>
+  </section>
+  <p id="finish" role="status" hidden></p>
+  <footer><button class="secondary" id="previous">Anterior</button><button class="secondary" id="next">Siguiente</button></footer>
+</main>
+<dialog id="studio"><form method="dialog" class="dialog-top"><h2>Configurar audios</h2><button class="secondary" aria-label="Cerrar">Cerrar</button></form>
+<p>Los audios quedan en este navegador.</p>
+<label for="clip"><strong>1. Elegí una frase</strong></label><select id="clip"></select>
+<div id="studioPhrase" class="phrase answer" lang="en-GB"></div>
+<p><strong>2. Agregá tu audio</strong></p>
+<div class="audio-row"><button id="record" class="secondary">Grabar con micrófono</button><label class="secondary upload">Elegir archivo de audio<input id="file" type="file" accept="audio/*,.m4a,.mp3,.wav,.ogg,.webm"></label></div>
+<div id="timing" hidden>
+  <audio id="editorAudio" controls preload="metadata"></audio>
+  <h3>3. Resaltá las palabras</h3>
+  <p>Reproducí en cámara lenta y tocá el botón cada vez que escuches la palabra indicada.</p>
+  <div class="audio-row"><button class="primary" id="tap">Empezar a marcar</button><button class="secondary" id="stopSync" hidden>Cancelar marcado</button><button class="secondary" id="previewSync" hidden>Probar resaltado</button></div>
+  <p id="syncStatus" aria-live="polite"></p>
+  <details id="manualTiming"><summary>Ajustar tiempos a mano</summary><div id="cues"></div></details>
+  <button class="primary" id="save">Guardar audio</button>
+</div>
+<p role="status" id="studioStatus"></p>
+</dialog>
+</body></html>

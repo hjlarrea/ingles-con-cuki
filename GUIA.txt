@@ -1,0 +1,18 @@
+INGLÉS CON CUKI
+
+Abrí index.html en un navegador actual para practicar. Los ejemplos de respuesta
+se pueden adaptar a la edad, la familia, la ropa y el día de quien practica.
+
+Para agregar tu voz, elegí el ejercicio y abrí «Configurar audios». Seleccioná
+la pregunta o la respuesta modelo que querés grabar y leé la frase tal como
+aparece en inglés. También podés cargar un MP3, WAV u otro formato que tu
+navegador reproduzca. Si el navegador no da acceso al micrófono desde el
+archivo local, grabá con tu aplicación habitual y cargá el archivo.
+
+Para resaltar las palabras, tocá «Empezar a marcar». El audio se reproduce
+despacio. Tocá el botón en cuanto escuches la palabra que te indica. Podés
+probar el resaltado y ajustar los tiempos antes de guardar. También podés
+guardar solo el audio y marcar las palabras más tarde.
+
+El progreso empieza de cero en cada visita. Las grabaciones se conservan
+en el mismo navegador, dispositivo y dirección del sitio.
